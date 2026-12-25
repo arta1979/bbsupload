@@ -76,7 +76,7 @@
         if (!receiverReady || !frame?.contentWindow) return;
         readQueue().then((reports) => {
             if (!reports.length) {
-                setStatus("Sinkronisasi selesai. Semua laporan DUKOPS sudah masuk ke dokumentasi.");
+                setStatus("");
                 return;
             }
 
